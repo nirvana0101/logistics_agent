@@ -1,0 +1,19 @@
+# Google Generative AI SDK
+google-generativeai
+
+# Data validation
+pydantic
+pydantic-settings
+
+# API mocking
+fastapi
+uvicorn
+
+# Development tools
+black
+flake8
+pytest
+
+# Optional: For enhanced LLM capabilities
+langchain
+langchain-google-vertexai
