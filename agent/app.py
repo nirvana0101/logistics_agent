@@ -16,9 +16,11 @@ class LogisticsAgent:
         # 1. 先从核心工具开始调试，避免Token消耗过快
         # 只使用最核心的工具：查询物流状态和查询订单列表
         self.tools_list = [
-            get_tracking_status,
-            page_orders
-        ]
+        get_tracking_status,
+        page_orders,
+        create_order,           # 👈 确保这些核心功能在列表中
+        create_shipping_order   # 👈 对应任务书中的“快速创建”需求
+    ]
         
         # 2. 【核心修正】必须在这里传入 tools！
         # 如果这里没传，后面的 start_chat 就不支持自动调用
