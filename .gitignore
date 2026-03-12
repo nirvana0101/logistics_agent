@@ -1,0 +1,4 @@
+# 忽略目录
+.trae/
+.mypy_cache/
+__pycache/
